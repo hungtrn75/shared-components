@@ -1,15 +1,13 @@
 import { Text, View } from 'react-native';
 import { StyleSheet } from 'react-native-unistyles';
 
-const Block = () => {
+export const Block = () => {
   return (
     <View style={styles.container}>
       <Text>Test Block</Text>
     </View>
   );
 };
-
-export default Block;
 
 const styles = StyleSheet.create((theme) => {
   return {

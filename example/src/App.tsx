@@ -1,6 +1,5 @@
 import { Text, View, StyleSheet } from 'react-native';
-import { multiply } from 'shared-components';
-import Block from '../../src/components/block';
+import { multiply, Block } from 'shared-components';
 
 const result = multiply(3, 7);
 
