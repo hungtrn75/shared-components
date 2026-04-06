@@ -7,6 +7,16 @@ const root = path.resolve(__dirname, '..');
 module.exports = getConfig(
   {
     presets: ['module:@react-native/babel-preset'],
+    plugins: [
+      [
+        'react-native-unistyles/plugin',
+        {
+          root: 'src',
+          debug: true,
+          autoProcessImports: ['shared-components', './unistyles'],
+        },
+      ],
+    ],
   },
   { root, pkg }
 );
